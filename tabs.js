@@ -1,6 +1,6 @@
 // Views: the hero is the home view; each section opens on its own under the top bar.
 (function () {
-    const ids = ['hero', 'about', 'awards', 'projects', 'publications', 'experience', 'skills', 'contact'];
+    const ids = ['hero', 'projects', 'publications', 'awards', 'contact'];
     const navLinks = document.querySelectorAll('.nav-links a');
 
     function show(id) {
@@ -29,4 +29,19 @@
 
     window.addEventListener('hashchange', () => show(location.hash.slice(1)));
     show(location.hash.slice(1));
+})();
+
+// Project filter
+(function () {
+    const bar = document.querySelector('.filter-bar');
+    if (!bar) return;
+    bar.addEventListener('click', e => {
+        const b = e.target.closest('button'); if (!b) return;
+        bar.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+        const f = b.dataset.f;
+        document.querySelectorAll('.project-card').forEach(c => {
+            const cat = c.dataset.cat || 'all';
+            c.classList.toggle('f-hidden', !(f === 'all' || cat === f || cat === 'all'));
+        });
+    });
 })();
