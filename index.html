@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=10">
+    <link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
     <!-- Navigation -->
@@ -262,6 +262,48 @@
                     </div>
                 </article>
 
+                <article class="project-card featured" data-cat="ml">
+                    <div class="project-label">Featured · Pipelines &amp; Statistics · Nov 2026</div>
+                    <h3 class="project-name">NewsImpact</h3>
+                    <div class="project-stat"><b>151 tests</b><span>and 37 decision records in CI</span></div>
+                    <p class="project-desc">An hourly pipeline for investors who follow a list of stocks. For every story it asks: is it real, how far can its sources be trusted, did the share price move beyond its market, and what usually follows. <strong>It states facts and what to check, never what to buy or sell.</strong></p>
+                    <ul class="project-highlights">
+                        <li>Event study against the market (SPY, STW): alpha and beta over 120 trading days, abnormal and cumulative abnormal returns, significance at z 1.96.</li>
+                        <li>Source reliability as a Beta-Binomial model per source and topic, so a score comes with an interval that can be explained.</li>
+                        <li>One gateway for every model call: cache, budget check, ledger, a $5 monthly cap with a free fallback. Haiku chosen over Opus on a labelled set (0.96 vs 0.98 at a thirtieth of the cost).</li>
+                        <li>Six modules with one template, talking only through typed events; import rules enforced in CI; every setting stored with its reason.</li>
+                        <li><strong>Tested by:</strong> 151 tests, type checks, import rules, an API contract check, a Docker smoke test and a secret scan on every push. Runs on demo data; the serverless design is a decision record, not a deployment.</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Python 3.12</span><span>Pydantic</span><span>SQLite</span><span>GitHub Actions</span><span>Docker</span><span>Anthropic API</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://inspiring-ming.github.io/portfolio/newsimpact.html" target="_blank" rel="noopener">Design notes</a>
+                        <a href="https://github.com/Inspiring-Ming/NewsImpact" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </article>
+
+                <article class="project-card featured" data-cat="llm">
+                    <div class="project-label">Featured · LLM Evaluation · TFSC 2026</div>
+                    <h3 class="project-name">LLM-as-a-Judge Study</h3>
+                    <div class="project-stat"><b>0.172 vs 0.464</b><span>two judges, identical inputs</span></div>
+                    <p class="project-desc">Do the big four Australian banks report what the SASB standard says is material? Two models scored the same 20 reports (ANZ, CBA, NAB, Westpac) and disagreed on the size of the gap. <strong>Agreement between models is not accuracy,</strong> so the score was tested before anyone used it.</p>
+                    <ul class="project-highlights">
+                        <li>Checksummed reports and fixed chunking (568 evidence chunks), so the same evidence comes back on every run.</li>
+                        <li>Deterministic keyword retrieval per SASB topic, chosen over embeddings because a study has to be reproduced exactly.</li>
+                        <li>Two judges on identical inputs; weight and prompt ablations; three repeat runs; 30 pairs checked by hand.</li>
+                        <li><strong>Tested by:</strong> the ablations and repeat runs are scripts in the repository; the result is reported as provisional with no cause claimed. Accepted in Technological Forecasting and Social Change.</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Python</span><span>Two hosted LLMs</span><span>PDF chunking</span><span>pandas</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://inspiring-ming.github.io/portfolio/materiality-study.html" target="_blank" rel="noopener">Design notes</a>
+                        <a href="https://inspiring-ming.github.io/Quantifying-Materiality-Misalignment-Risk-/" target="_blank" rel="noopener">Results</a>
+                        <a href="https://github.com/Inspiring-Ming/Quantifying-Materiality-Misalignment-Risk-" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </article>
+
                 <article class="project-card" data-cat="ml">
                     <div class="project-label">Deep Learning & NLP</div>
                     <h3 class="project-name">IMDb Sentiment Analysis</h3>
@@ -298,9 +340,23 @@
                     </div>
                 </article>
 
+                <article class="project-card" data-cat="data">
+                    <div class="project-label">Knowledge Graph &amp; Ontology · Electronics 2024</div>
+                    <h3 class="project-name">ESGMKG: Metrics Knowledge Graph</h3>
+                    <div class="project-stat"><b>RDF / OWL</b><span>one graph, three serialisations</span></div>
+                    <p class="project-desc">The ontology behind the metric system: company disclosure metrics modelled once in RDF/OWL and published as Turtle, RDF/XML and JSON, with a Stardog build. The case study used the IFRS framework in banking. <em>Electronics</em> 13(9), 1719.</p>
+                    <div class="project-tech">
+                        <span>RDF/OWL</span><span>SPARQL</span><span>Stardog</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Inspiring-Ming/ESGMKnowledgeGraph" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://doi.org/10.3390/electronics13091719" target="_blank" rel="noopener">Paper</a>
+                    </div>
+                </article>
+
                 <article class="project-card project-add" data-cat="all">
                     <h3 class="project-name">+ More on GitHub</h3>
-                    <p class="project-desc">Source, tests and READMEs for all of the above, plus smaller experiments.</p>
+                    <p class="project-desc">Source, tests and READMEs for all of the above, plus smaller exercises: a public-data API client, an ASX announcements notebook and course material for SENG2021.</p>
                     <div class="project-links">
                         <a href="https://github.com/Inspiring-Ming" target="_blank" rel="noopener">GitHub Profile</a>
                     </div>
