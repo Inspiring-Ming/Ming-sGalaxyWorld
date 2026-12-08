@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mingqin (Jasmin) Yu | AI Engineer & Data Scientist</title>
-    <meta name="description" content="Mingqin (Jasmin) Yu - AI Engineer and Data Scientist in Sydney. LLM applications, AI agents, machine learning and data pipelines for financial services and ESG. PhD in Computer Science and Engineering, UNSW.">
+    <meta name="description" content="Mingqin (Jasmin) Yu - AI Engineer and Data Scientist in Sydney. LLM applications, AI agents, machine learning and data pipelines, with the tests and controls around them. PhD in Computer Science and Engineering, UNSW.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -44,12 +44,13 @@
                     <span>AI Agents &amp; LLM Applications</span>
                     <span>Machine Learning Models</span>
                     <span>Data Pipelines &amp; APIs</span>
-                    <span>Knowledge Graphs for ESG &amp; Finance</span>
+                    <span>Knowledge Graphs &amp; Traceable Data</span>
                 </span>
             </p>
-            <p class="hero-subtitle">AI Engineer and Data Scientist in Sydney. For the past four years I have built <strong>LLM pipelines, tool-calling agents and machine learning models</strong> for financial services and ESG, with the <strong>data pipelines, APIs, tests and guardrails</strong> around them, on an industry programme with Cognitivo and Westpac.</p>
+            <p class="hero-subtitle">AI Engineer and Data Scientist in Sydney. For the past four years I have built <strong>LLM pipelines, tool-calling agents and machine learning models</strong> for a bank and its data partner, with the <strong>data pipelines, APIs, tests and guardrails</strong> around them. Every number traceable to its source; every model measured before it is trusted.</p>
             <div class="hero-links">
                 <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="https://inspiring-ming.github.io/portfolio/" class="btn btn-outline" target="_blank" rel="noopener">Design Notes</a>
                 <a href="#contact" class="btn btn-outline">Get in Touch</a>
             </div>
         </div>
@@ -64,8 +65,8 @@
             <div class="about-compact">
                 <div class="about-bio">
                     <h2 class="section-title">About</h2>
-                    <p>I'm an <strong>AI Engineer and Data Scientist</strong>. I build LLM applications, AI agents and machine learning models, and the data pipelines and APIs that feed them. Most of my work has been in financial services and ESG, where the numbers have to be right and every answer has to show where it came from.</p>
-                    <p>For the past four years I worked on an industry programme with Cognitivo and Westpac, through UNSW. I built data pipelines over 420,000+ records from reports, APIs and vendor feeds; LLM pipelines that extract figures from long regulatory documents; a retrieval service over 937,000 records; and two tool-calling agents with role-based access, a check that every number came from a tool result, call caps and full tracing. Everything is containerised, tested in CI and evaluated with repeat runs. I led a team of four from a vague brief to a working prototype.</p>
+                    <p>I'm an <strong>AI Engineer and Data Scientist</strong>. I build LLM applications, AI agents and machine learning models, and the data pipelines and APIs that feed them. Most of my work has been for financial services, on company disclosure, portfolio and market data, where the numbers have to be right and every answer has to show where it came from. The <a href="https://inspiring-ming.github.io/portfolio/" target="_blank" rel="noopener">design notes</a> walk through each project: the problem, the options weighed, the choice made and where it sits in the code.</p>
+                    <p>For the past four years I worked on an industry programme with Cognitivo and Westpac, through UNSW. I built data pipelines over 420,000+ records from reports, APIs and licensed datasets; LLM pipelines that extract figures from long regulatory documents; a retrieval service over 937,000 records; and two tool-calling agents with role-based access, a check that every number came from a tool result, call caps and full tracing. Everything is containerised, tested in CI and evaluated with repeat runs. I led a team of four from a vague brief to a working prototype.</p>
                     <p>Before that I spent two years at a bank as a relationship manager, assessing lending and credit risk. I hold a PhD in Computer Science and Engineering from UNSW, a Master of Finance, and CFA Institute certificates in ESG investing and climate risk. I also teach machine learning, NLP and algorithms part-time at UNSW and the University of Sydney.</p>
                 </div>
                 <div class="about-snapshot">
@@ -75,11 +76,11 @@
                     </div>
                     <div class="snapshot-item">
                         <span class="snapshot-label">Engineering</span>
-                        <span class="snapshot-value">Python &middot; SQL &middot; LLM APIs (Anthropic, OpenAI) &middot; RAG &amp; Tool-calling Agents &middot; scikit-learn &middot; TensorFlow / Keras &middot; Flask, FastAPI &amp; REST APIs &middot; Knowledge Graphs (RDF, SPARQL) &middot; Docker &middot; pytest &amp; CI/CD &middot; AWS</span>
+                        <span class="snapshot-value">Python &middot; SQL &middot; LLM APIs (Anthropic, OpenAI) &middot; RAG &amp; Tool-calling Agents &middot; scikit-learn &middot; TensorFlow / Keras &middot; Flask, FastAPI &amp; REST APIs &middot; Knowledge Graphs (RDF, SPARQL) &middot; Docker &middot; pytest &amp; CI/CD (GitHub Actions)</span>
                     </div>
                     <div class="snapshot-item">
                         <span class="snapshot-label">Domain</span>
-                        <span class="snapshot-value">ESG &amp; Sustainability &middot; Climate Risk &middot; Financial Services &middot; Responsible &amp; Explainable AI</span>
+                        <span class="snapshot-value">Financial Services &middot; Company Disclosure &amp; Market Data &middot; Risk &amp; Compliance &middot; Responsible &amp; Explainable AI</span>
                     </div>
                     <div class="snapshot-item">
                         <span class="snapshot-label">Research</span>
@@ -143,8 +144,8 @@
 
                 <article class="project-card featured">
                     <div class="project-label">Featured · Agentic AI · Oct 2026</div>
-                    <h3 class="project-name">ESG Portfolio Agent</h3>
-                    <p class="project-desc">An LLM agent that answers portfolio carbon-intensity questions and runs pre-trade ESG compliance checks on top of an existing enterprise system. <strong>The model chooses each step; deterministic services do the work.</strong> The model never computes a number and never executes an action itself.</p>
+                    <h3 class="project-name">Portfolio Agent</h3>
+                    <p class="project-desc">The controls a bank would want before an agent touches its data. An LLM agent that answers portfolio questions and checks trades against mandate limits on top of an existing metric system. <strong>The model chooses each step; deterministic services do the work.</strong> The model never computes a number and never executes an action itself.</p>
                     <ul class="project-highlights">
                         <li>Role-based access: a portfolio manager and a compliance officer get different entitlements; signed session tokens and rate limits at the boundary.</li>
                         <li>A trade that breaches the mandate is held for approval by a second person with the override entitlement (four-eyes rule).</li>
@@ -156,25 +157,27 @@
                         <span>Python</span><span>Claude (tool use)</span><span>MCP</span><span>FastAPI</span><span>Docker Compose</span><span>pytest</span>
                     </div>
                     <div class="project-links">
+                        <a href="https://inspiring-ming.github.io/portfolio/portfolio-agent.html" target="_blank" rel="noopener">Design notes</a>
                         <a href="https://github.com/Inspiring-Ming/AI-Agent-for-ESG" target="_blank" rel="noopener">GitHub</a>
                     </div>
                 </article>
 
                 <article class="project-card featured">
                     <div class="project-label">Featured · RAG &amp; Agents · AMP AI Expo, May 2026</div>
-                    <h3 class="project-name">Reporting Agent for ESG</h3>
-                    <p class="project-desc">A question-answering service over an ESG knowledge store of <strong>937,000 records</strong>, with two paths built to be compared: a fixed retrieval pipeline and a tool-calling agent. The simpler path stayed the default because it is cheaper and easier to test.</p>
+                    <h3 class="project-name">Reporting Agent</h3>
+                    <p class="project-desc">A question-answering service over a metric store of <strong>937,000 records</strong>, with two paths built to be compared: a fixed retrieval pipeline and a tool-calling agent. The simpler path stayed the default because it is cheaper and easier to test.</p>
                     <ul class="project-highlights">
                         <li>Five read-only tools over one data store; eight-turn cap instead of an open loop; tool failures returned to the model so it recovers.</li>
                         <li>Answers labelled as grounded in the store or extended by the model, so a reader can see what is evidenced.</li>
                         <li>Prompt caching with token reporting; six SASB industries, including insurance and banking.</li>
-                        <li>Flask service, Docker, deployed on Render; shown at the AMP AI Expo.</li>
-                        <li><strong>Tested by:</strong> 18 pytest tests in GitHub Actions against scripted model responses, so the control flow is verified with no API key or dataset.</li>
+                        <li>Flask service in Docker; shown at the AMP AI Expo.</li>
+                        <li><strong>Tested by:</strong> 21 pytest tests in GitHub Actions against scripted model responses, so the control flow is verified with no API key or dataset.</li>
                     </ul>
                     <div class="project-tech">
                         <span>Python</span><span>Anthropic API</span><span>RAG</span><span>Flask</span><span>Docker</span><span>GitHub Actions</span>
                     </div>
                     <div class="project-links">
+                        <a href="https://inspiring-ming.github.io/portfolio/reporting-agent.html" target="_blank" rel="noopener">Design notes</a>
                         <a href="https://inspiring-ming.github.io/Reporting-Agent-for-ESG/" target="_blank" rel="noopener">Project Page</a>
                         <a href="https://github.com/Inspiring-Ming/Reporting-Agent-for-ESG" target="_blank" rel="noopener">GitHub</a>
                     </div>
@@ -182,11 +185,11 @@
 
                 <article class="project-card featured">
                     <div class="project-label">Featured · Data Science & Analytics</div>
-                    <h3 class="project-name">ESG Landscape Explorer</h3>
-                    <p class="project-desc">An interactive ESG analytics application that transforms <strong>6.6M raw observations</strong> into an analysis-ready dataset covering <strong>57,771 companies and 95 ESG metrics</strong>. Applies PCA, K-Means clustering, industry profiling, and SQL-based exploration to uncover patterns across companies and industries.</p>
+                    <h3 class="project-name">Company Metrics Explorer</h3>
+                    <p class="project-desc">An interactive analytics application that transforms <strong>6.6M raw observations</strong> into an analysis-ready dataset covering <strong>57,771 companies and 95 metrics</strong>. Applies PCA, K-Means clustering, industry profiling, and SQL-based exploration to uncover patterns across companies and industries.</p>
                     <ul class="project-highlights">
                                                 <li>Found that the leading factor (17.5% of variance) measured how much each company reports, not how it performs, and flagged it as a data artefact before building on it.</li>
-                        <li>Built K-Means company archetypes in PCA space and analysed reported vs. estimated ESG disclosures.</li>
+                        <li>Built K-Means company archetypes in PCA space and analysed reported vs. vendor-estimated figures.</li>
                         <li>Developed an interactive dashboard with visual analytics and a read-only SQL console over curated SQLite tables.</li>
                         <li>Deployed as a live application on Hugging Face Spaces.</li>
                     </ul>
@@ -194,19 +197,20 @@
                         <span>Python</span><span>scikit-learn</span><span>Pandas</span><span>PCA</span><span>K-Means</span><span>SQLite</span><span>Streamlit</span><span>Plotly</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://inspiring-ming-esg-landscape-explorer.hf.space/" target="_blank" rel="noopener">Live App</a>
+                        <a href="https://inspiring-ming.github.io/portfolio/esg-landscape.html" target="_blank" rel="noopener">Design notes</a>
+                        <a href="https://huggingface.co/spaces/Inspiring-Ming/esg-landscape-explorer" target="_blank" rel="noopener">Live App</a>
                     </div>
                     <p class="project-note">Demo password: <strong>ming</strong></p>
                 </article>
 
                 <article class="project-card featured">
                     <div class="project-label">Featured · Knowledge Graphs & Software Architecture</div>
-                    <h3 class="project-name">ESG Knowledge Graph System</h3>
-                    <p class="project-desc">An ontology-driven system for ESG metric management, computation, and reporting. Uses an RDF knowledge graph to connect reporting frameworks, categories, metrics, calculation models, and company data, supporting automated metric computation with traceable data lineage.</p>
+                    <h3 class="project-name">Metric Knowledge Graph System</h3>
+                    <p class="project-desc">An ontology-driven system for metric definition, computation and reporting: one shared set of 100+ metric definitions, 420,000 records under a data contract, a REST API, and reports an auditor can follow. Uses an RDF knowledge graph to connect reporting frameworks, categories, metrics, calculation models, and company data, supporting automated metric computation with traceable data lineage.</p>
                     <ul class="project-highlights">
                         <li>Designed a four-service architecture covering knowledge graph management, data retrieval, metric calculation, and report generation.</li>
-                        <li>Modelled ESG knowledge using RDF/OWL and implemented seven competency questions (CQ1&ndash;CQ7) with SPARQL.</li>
-                        <li>Integrated <strong>422K+ records across 40+ companies</strong> for ESG metric computation and analysis.</li>
+                        <li>Modelled the metric domain using RDF/OWL and implemented seven competency questions (CQ1&ndash;CQ7) with SPARQL.</li>
+                        <li>Integrated <strong>422K+ records across 40+ companies</strong> for metric computation and analysis.</li>
                         <li>Generated PDF and Word reports with traceable metric calculations and data lineage.</li>
                         <li>Implemented use cases for the Semiconductors (TC-SC) and Commercial Banking (FN-CB) industries.</li>
                         <li><strong>Tested by:</strong> seven competency questions the graph must answer, a data contract on the three external datasets, and a pytest suite.</li>
@@ -215,16 +219,16 @@
                         <span>Python</span><span>Flask</span><span>RDFLib</span><span>RDF/OWL</span><span>SPARQL</span><span>Pandas</span><span>REST APIs</span><span>ReportLab</span>
                     </div>
                     <div class="project-links">
+                        <a href="https://inspiring-ming.github.io/portfolio/esg-metric-system.html" target="_blank" rel="noopener">Design notes</a>
                         <a href="https://inspiring-ming.github.io/ESG-Metric-System/" target="_blank" rel="noopener">Project Page</a>
                         <a href="https://github.com/Inspiring-Ming/ESG-Metric-System" target="_blank" rel="noopener">GitHub</a>
-                        <a href="https://esgalaxy.com.ngrok.dev" target="_blank" rel="noopener">Live Demo</a>
                     </div>
                 </article>
 
                 <article class="project-card featured">
-                    <div class="project-label">Featured · LLMs & Knowledge Graphs · Under Review</div>
-                    <h3 class="project-name">OntoMetric</h3>
-                    <p class="project-desc">An ontology-guided LLM framework that transforms ESG and sustainability standards into structured knowledge graphs through a three-stage <strong>segmentation, extraction, and validation</strong> pipeline.</p>
+                    <div class="project-label">Featured · LLMs & Knowledge Graphs · IEEE ICKG 2026</div>
+                    <h3 class="project-name">OntoMetric extraction</h3>
+                    <p class="project-desc">An ontology-guided LLM framework that turns long reporting standards into structured knowledge graphs through a three-stage <strong>segmentation, extraction, and validation</strong> pipeline.</p>
                     <ul class="project-highlights">
                         <li>Designed ontology-guided LLM extraction across five entity types and five relationship types.</li>
                         <li>Implemented semantic type verification and rule-based schema validation with provenance tracking.</li>
@@ -237,6 +241,7 @@
                         <span>Python</span><span>LLMs</span><span>Claude Sonnet</span><span>RDF/OWL</span><span>SPARQL</span><span>PyPDF2</span><span>Knowledge Graphs</span>
                     </div>
                     <div class="project-links">
+                        <a href="https://inspiring-ming.github.io/portfolio/ontometric.html" target="_blank" rel="noopener">Design notes</a>
                         <a href="https://inspiring-ming.github.io/OntoMetric/" target="_blank" rel="noopener">Project Page</a>
                         <a href="https://github.com/Inspiring-Ming/OntoMetric" target="_blank" rel="noopener">GitHub</a>
                         <a href="https://drive.google.com/file/d/1FwsMIAP5nPab4gmboj_oOvq8pmzK62aE/view?usp=sharing" target="_blank" rel="noopener">Paper</a>
@@ -258,6 +263,7 @@
                         <span>Python</span><span>TensorFlow / Keras</span><span>Word2Vec</span><span>NLP</span><span>Docker</span>
                     </div>
                     <div class="project-links">
+                        <a href="https://inspiring-ming.github.io/portfolio/imdb-sentiment.html" target="_blank" rel="noopener">Design notes</a>
                         <a href="https://huggingface.co/spaces/Inspiring-Ming/imdb-sentiment-dl" target="_blank" rel="noopener">Live Demo</a>
                         <a href="https://github.com/Inspiring-Ming/imdb-sentiment-dl" target="_blank" rel="noopener">GitHub</a>
                     </div>
@@ -271,6 +277,7 @@
                         <span>Python</span><span>scikit-learn</span><span>NLP</span><span>pytest</span>
                     </div>
                     <div class="project-links">
+                        <a href="https://inspiring-ming.github.io/portfolio/topic-recommender.html" target="_blank" rel="noopener">Design notes</a>
                         <a href="https://github.com/Inspiring-Ming/nlp-topic-recommender" target="_blank" rel="noopener">GitHub</a>
                     </div>
                 </article>
@@ -313,7 +320,7 @@
                     <div class="pub-content">
                         <h3 class="pub-title">Quantifying ESG Materiality Misalignment Risk using Large Language Models: Implications for Decision-Making in Commercial Banking</h3>
                         <p class="pub-authors"><strong>Mingqin Yu</strong>, Fethi Tan, Fethi A. Rabhi, Allen Hsiao</p>
-                        <p class="pub-venue">Journal submission, under review</p>
+                        <p class="pub-venue">Technological Forecasting and Social Change (accepted)</p>
                         <div class="pub-tags">
                             <span class="tag">LLM</span>
                             <span class="tag">ESG Materiality</span>
@@ -341,7 +348,7 @@
                     <div class="pub-content">
                         <h3 class="pub-title">OntoMetric: An Ontology-Driven LLM-Assisted Framework for Automated ESG Metric Knowledge Graph Generation</h3>
                         <p class="pub-authors"><strong>Mingqin Yu</strong>, Fethi A. Rabhi, Boming Xia, Qinghua Lu</p>
-                        <p class="pub-venue">Under Review</p>
+                        <p class="pub-venue">IEEE International Conference on Knowledge Graph (ICKG 2026); arXiv 2512.01289</p>
                         <p class="pub-abstract">A three-stage pipeline embedding the ESGMKG ontology into extraction and validation, achieving 65–90% semantic accuracy and 80%+ schema compliance across five major ESG frameworks (SASB, TCFD, IFRS S2, AASB S2). Demonstrates 48× cost reduction compared to baseline LLM approaches.</p>
                         <div class="pub-tags">
                             <span class="tag">Knowledge Graph</span>
@@ -446,8 +453,8 @@
                         <p class="timeline-org">Embedded with Cognitivo &amp; Westpac, through UNSW and the FinTech AI Innovation Consortium (FAIC)</p>
                         <ul class="timeline-details">
                             <li>Built LLM pipelines that extract figures from long regulatory documents, a retrieval service over 937,000 records, two tool-calling agents, and classifiers in scikit-learn and Keras.</li>
-                            <li>Built data pipelines over 420,000+ records from reports, APIs and vendor feeds, with reconciliation checks and a data contract on inputs; served through Flask and FastAPI, containerised with Docker, released through CI/CD.</li>
-                            <li>Tested the plumbing deterministically and evaluated the judgement separately: 18 pytest tests in CI against scripted model responses, plus repeat-run evaluation against fixed cases.</li>
+                            <li>Built data pipelines over 420,000+ records from reports, APIs and licensed datasets, with reconciliation checks and a data contract on inputs; served through Flask and FastAPI, containerised with Docker, released through CI/CD.</li>
+                            <li>Tested the plumbing deterministically and evaluated the judgement separately: 21 pytest tests in CI against scripted model responses, plus repeat-run evaluation against fixed cases.</li>
                             <li>Worked with the partner's analysts to turn vague briefs into requirements, prototypes and demos; led a team of four. Prototypes were shown at the AMP AI Expo (2026).</li>
                         </ul>
                     </div>
@@ -580,7 +587,7 @@
                         <li>Service-Oriented Backends</li>
                         <li>System & Data Integration</li>
                         <li>Testing, Git & CI/CD</li>
-                        <li>Docker & AWS</li>
+                        <li>Docker & containerised deployment</li>
                     </ul>
                 </div>
 
@@ -598,12 +605,11 @@
                 <div class="skill-category">
                     <h3>Domain Expertise</h3>
                     <ul>
-                        <li>ESG & Sustainability</li>
                         <li>Financial Services & FinTech</li>
-                        <li>Climate Risk</li>
-                        <li>ESG Reporting & Standards (ISSB / IFRS S1 & S2, SASB, TCFD)</li>
+                        <li>Risk, Compliance & Audit Trails</li>
+                        <li>Company Disclosure Standards (ISSB / IFRS S1 & S2, SASB, TCFD)</li>
                         <li>Responsible & Explainable AI</li>
-                        <li>Sustainable & Responsible Investment</li>
+                        <li>Sustainability & Climate Risk (CFA certificates)</li>
                     </ul>
                 </div>
 
@@ -628,7 +634,7 @@
         <div class="container">
             <h2 class="section-title">Get in Touch</h2>
             <div class="contact-content">
-                <p class="contact-intro">I'm looking for AI Engineer and Data Scientist roles in Sydney, in financial services and ESG. I have full work rights in Australia. If you are building LLM applications or agents that have to be tested and trusted, let's talk.</p>
+                <p class="contact-intro">I'm looking for AI Engineer and Data Scientist roles in Sydney. If you are building LLM applications or agents that have to be tested and trusted, let's talk.</p>
                 <div class="contact-links">
                     <a href="https://www.linkedin.com/in/mingqin-yu-610a3419b/" target="_blank" rel="noopener" class="contact-item">
                         <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
