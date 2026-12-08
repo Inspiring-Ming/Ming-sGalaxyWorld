@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
     <!-- Navigation -->
@@ -19,6 +19,7 @@
                 <span></span><span></span><span></span>
             </button>
             <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#publications">Publications</a></li>
                 <li><a href="#awards">Awards</a></li>
@@ -31,6 +32,9 @@
     <section id="hero">
         <div class="hero-bg">
             <div class="hero-grid"></div>
+            <div class="orb orb-a"></div>
+            <div class="orb orb-b"></div>
+            <div class="orb orb-c"></div>
         </div>
         <div class="hero-content hero-two">
             <div class="hero-text">
@@ -51,6 +55,12 @@
                     <a href="https://inspiring-ming.github.io/portfolio/" class="btn btn-outline" target="_blank" rel="noopener">Design Notes</a>
                     <a href="#contact" class="btn btn-outline">Get in Touch</a>
                 </div>
+                <div class="hero-stats">
+                    <a href="#publications"><b>6</b><span>peer-reviewed papers</span></a>
+                    <a href="#projects"><b>937k</b><span>rows behind one agent</span></a>
+                    <a href="#projects"><b>48x</b><span>cheaper extraction</span></a>
+                    <a href="#projects"><b>4 of 21</b><span>invented figures caught</span></a>
+                </div>
             </div>
             <div class="hero-figure" aria-label="How my systems fit together">
                 <svg viewBox="0 0 560 440" role="img">
@@ -67,15 +77,15 @@
                     </g>
                     <g class="node src"><a href="#projects">
                         <rect x="20" y="22" width="150" height="36" rx="18"/><text x="95" y="45">Reports &amp; filings</text></a>
-                        <a href="#projects"><rect x="205" y="22" width="150" height="36" rx="18"/><text x="280" y="45">APIs &amp; licensed data</text></a>
-                        <a href="#projects"><rect x="390" y="22" width="150" height="36" rx="18"/><text x="465" y="45">Market data</text></a>
+                        <a style="--i:1" href="#projects"><rect x="205" y="22" width="150" height="36" rx="18"/><text x="280" y="45">APIs &amp; licensed data</text></a>
+                        <a style="--i:2" href="#projects"><rect x="390" y="22" width="150" height="36" rx="18"/><text x="465" y="45">Market data</text></a>
                     </g>
-                    <a href="#projects" class="node"><rect x="140" y="96" width="280" height="38" rx="8"/><text x="280" y="113" class="t1">Data pipelines &amp; data contracts</text><text x="280" y="127" class="t2">420,000+ records keep source, unit and date</text></a>
-                    <a href="#projects" class="node"><rect x="140" y="166" width="280" height="38" rx="8"/><text x="280" y="183" class="t1">Knowledge graph of metric definitions</text><text x="280" y="197" class="t2">100+ metrics defined once, with provenance</text></a>
-                    <a href="#projects" class="node"><rect x="40" y="236" width="240" height="52" rx="8"/><text x="160" y="254" class="t1">LLM extraction</text><text x="160" y="268" class="t2">OntoMetric: under 10% to 65 to 90%</text><text x="160" y="281" class="t2">48x lower cost per validated result</text></a>
-                    <a href="#projects" class="node"><rect x="280" y="236" width="240" height="52" rx="8"/><text x="400" y="254" class="t1">Tool-calling agents</text><text x="400" y="268" class="t2">Reporting Agent: 937,000 rows, 5 tools</text><text x="400" y="281" class="t2">Portfolio Agent: roles and approval</text></a>
-                    <a href="#projects" class="node ctl"><rect x="110" y="318" width="340" height="38" rx="8"/><text x="280" y="335" class="t1">Controls</text><text x="280" y="349" class="t2">roles, second approver, number check, tests in CI</text></a>
-                    <a href="#publications" class="node out"><rect x="140" y="386" width="280" height="40" rx="20"/><text x="280" y="411" class="t1">Traceable answers, every figure to its source</text></a>
+                    <a style="--i:3" href="#projects" class="node"><rect x="140" y="96" width="280" height="38" rx="8"/><text x="280" y="113" class="t1">Data pipelines &amp; data contracts</text><text x="280" y="127" class="t2">420,000+ records keep source, unit and date</text></a>
+                    <a style="--i:4" href="#projects" class="node"><rect x="140" y="166" width="280" height="38" rx="8"/><text x="280" y="183" class="t1">Knowledge graph of metric definitions</text><text x="280" y="197" class="t2">100+ metrics defined once, with provenance</text></a>
+                    <a style="--i:5" href="#projects" class="node"><rect x="40" y="236" width="240" height="52" rx="8"/><text x="160" y="254" class="t1">LLM extraction</text><text x="160" y="268" class="t2">OntoMetric: under 10% to 65 to 90%</text><text x="160" y="281" class="t2">48x lower cost per validated result</text></a>
+                    <a style="--i:6" href="#projects" class="node"><rect x="280" y="236" width="240" height="52" rx="8"/><text x="400" y="254" class="t1">Tool-calling agents</text><text x="400" y="268" class="t2">Reporting Agent: 937,000 rows, 5 tools</text><text x="400" y="281" class="t2">Portfolio Agent: roles and approval</text></a>
+                    <a style="--i:7" href="#projects" class="node ctl"><rect x="110" y="318" width="340" height="38" rx="8"/><text x="280" y="335" class="t1">Controls</text><text x="280" y="349" class="t2">roles, second approver, number check, tests in CI</text></a>
+                    <a style="--i:8" href="#publications" class="node out"><rect x="140" y="386" width="280" height="40" rx="20"/><text x="280" y="411" class="t1">Traceable answers, every figure to its source</text></a>
                 </svg>
             </div>
         </div>
@@ -84,6 +94,7 @@
     <!-- Awards & Grants Section -->
     <section id="awards" class="section section-alt view-hidden">
         <div class="container">
+            <a href="#hero" class="back-home">&#8592; Back to home</a>
             <h2 class="section-title">Awards, Grants &amp; Credentials</h2>
             <p class="section-sub">Funding I contributed to, scholarships along the way, and the certificates behind the finance side of my work.</p>
             <div class="honours">
@@ -139,6 +150,7 @@
     <!-- Projects Section -->
     <section id="projects" class="section view-hidden">
         <div class="container">
+            <a href="#hero" class="back-home">&#8592; Back to home</a>
             <h2 class="section-title">Projects</h2>
             <div class="filter-bar" role="tablist">
                 <button class="on" data-f="all">All</button>
@@ -311,6 +323,7 @@
     <!-- Publications Section -->
     <section id="publications" class="section view-hidden">
         <div class="container">
+            <a href="#hero" class="back-home">&#8592; Back to home</a>
             <h2 class="section-title">Publications</h2>
             <div class="publications-list">
 
@@ -456,6 +469,7 @@
     <!-- Contact Section -->
     <section id="contact" class="section view-hidden">
         <div class="container">
+            <a href="#hero" class="back-home">&#8592; Back to home</a>
             <h2 class="section-title">Get in Touch</h2>
             <div class="contact-content">
                 <p class="contact-intro">I'm looking for AI Engineer and Data Scientist roles in Sydney. If you are building LLM applications or agents that have to be tested and trusted, let's talk.</p>
@@ -488,7 +502,7 @@
         </div>
     </footer>
 
-    <script src="script.js?v=4"></script>
-    <script src="tabs.js?v=4"></script>
+    <script src="script.js?v=5"></script>
+    <script src="tabs.js?v=5"></script>
 </body>
 </html>
