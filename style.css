@@ -1414,3 +1414,6 @@ footer p {
 .hero-figure .node rect { animation: runglow 7s ease-in-out infinite; animation-delay: calc(1.8s + var(--i, 0) * 0.55s); }
 @keyframes runglow { 0%, 6%, 100% { stroke: #c9cff0; } 3% { stroke: #6c63ff; filter: drop-shadow(0 0 10px rgba(108, 99, 255, 0.45)); } }
 .hero-figure .node.out rect { animation: none; }
+.hero-figure .node text.t1 { font-size: 13px; }
+.hero-figure .node text.t2 { font-size: 10.5px; }
+.hero-figure .node text.t3 { fill: var(--accent); font-size: 10px; font-weight: 600; text-anchor: middle; font-family: var(--font-mono); }
