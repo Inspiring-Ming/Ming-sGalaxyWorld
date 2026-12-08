@@ -10,30 +10,6 @@ window.addEventListener('scroll', () => {
     }
 });
 
-// ===== Active Nav Link on Scroll =====
-const sections = document.querySelectorAll('section[id]');
-
-function highlightNavLink() {
-    const scrollY = window.pageYOffset;
-
-    sections.forEach(section => {
-        const sectionHeight = section.offsetHeight;
-        const sectionTop = section.offsetTop - 100;
-        const sectionId = section.getAttribute('id');
-
-        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-            navLinks.forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href') === `#${sectionId}`) {
-                    link.classList.add('active');
-                }
-            });
-        }
-    });
-}
-
-window.addEventListener('scroll', highlightNavLink);
-
 // ===== Mobile Menu Toggle =====
 const navToggle = document.querySelector('.nav-toggle');
 const navLinksContainer = document.querySelector('.nav-links');
@@ -46,26 +22,6 @@ navToggle.addEventListener('click', () => {
 navLinks.forEach(link => {
     link.addEventListener('click', () => {
         navLinksContainer.classList.remove('open');
-    });
-});
-
-// ===== Smooth Scroll with Offset =====
-navLinks.forEach(link => {
-    link.addEventListener('click', (e) => {
-        const href = link.getAttribute('href');
-        if (href.startsWith('#')) {
-            e.preventDefault();
-            const targetId = href.substring(1);
-            const targetSection = document.getElementById(targetId);
-
-            if (targetSection) {
-                const offsetTop = targetSection.offsetTop - 80;
-                window.scrollTo({
-                    top: offsetTop,
-                    behavior: 'smooth'
-                });
-            }
-        }
     });
 });
 
@@ -93,7 +49,7 @@ animatedElements.forEach(el => {
 // ===== Dynamic Year in Footer =====
 const footer = document.querySelector('footer p');
 if (footer) {
-    footer.innerHTML = `&copy; ${new Date().getFullYear()} Mingqin (Jasmin) Yu. All rights reserved.`;
+    footer.innerHTML = `&copy; ${new Date().getFullYear()} Jasmin (Mingqin) Yu. All rights reserved.`;
 }
 
 // ===== Cursor Glow Effect (optional, adds interactive feel) =====
@@ -115,5 +71,5 @@ document.querySelectorAll('a[href^="http"]').forEach(link => {
 });
 
 // ===== Log Page Load =====
-console.log('%cMingqin (Jasmin) Yu - Portfolio', 'color: #6c63ff; font-size: 20px; font-weight: bold;');
+console.log('%cJasmin (Mingqin) Yu - Portfolio', 'color: #6c63ff; font-size: 20px; font-weight: bold;');
 console.log('%cBuilt with semantic HTML, CSS, and vanilla JavaScript', 'color: #00d4aa; font-size: 12px;');

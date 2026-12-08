@@ -35,40 +35,54 @@
         <div class="hero-bg">
             <div class="hero-grid"></div>
         </div>
-        <div class="hero-content">
-            <p class="hero-greeting">Hello, I'm</p>
-            <h1 class="hero-name">Jasmin (Mingqin) <span class="accent">Yu</span></h1>
-            <p class="hero-role">
-                <span class="hero-role-static">I design &amp; build</span>
-                <span class="hero-role-rotate" aria-hidden="true">
-                    <span>AI Agents &amp; LLM Applications</span>
-                    <span>Machine Learning Models</span>
-                    <span>Data Pipelines &amp; APIs</span>
-                    <span>Knowledge Graphs &amp; Traceable Data</span>
-                </span>
-            </p>
-            <p class="hero-subtitle">AI Engineer and Data Scientist in Sydney. For the past four years I have built <strong>LLM pipelines, tool-calling agents and machine learning models</strong> for a bank and its data partner, with the <strong>data pipelines, APIs, tests and guardrails</strong> around them. Every number traceable to its source; every model measured before it is trusted.</p>
-            <div class="hero-links">
-                <a href="#projects" class="btn btn-primary">View Projects</a>
-                <a href="https://inspiring-ming.github.io/portfolio/" class="btn btn-outline" target="_blank" rel="noopener">Design Notes</a>
-                <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        <div class="hero-content hero-two">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Jasmin (Mingqin) <span class="accent">Yu</span></h1>
+                <p class="hero-role">
+                    <span class="hero-role-static">I design &amp; build</span>
+                    <span class="hero-role-rotate" aria-hidden="true">
+                        <span>AI Agents &amp; LLM Applications</span>
+                        <span>Machine Learning Models</span>
+                        <span>Data Pipelines &amp; APIs</span>
+                        <span>Knowledge Graphs &amp; Traceable Data</span>
+                    </span>
+                </p>
+                <p class="hero-subtitle">AI Engineer and Data Scientist in Sydney. Four years building <strong>LLM pipelines, tool-calling agents and machine learning models</strong> for a bank and its data partner, with the <strong>data pipelines, APIs, tests and guardrails</strong> around them. Every number traceable to its source; every model measured before it is trusted.</p>
+                <div class="hero-links">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="https://inspiring-ming.github.io/portfolio/" class="btn btn-outline" target="_blank" rel="noopener">Design Notes</a>
+                    <a href="#contact" class="btn btn-outline">Get in Touch</a>
+                </div>
             </div>
-            <p class="hero-hint">Pick a section below.</p>
+            <div class="hero-figure" aria-label="How my systems fit together">
+                <svg viewBox="0 0 560 440" role="img">
+                    <defs>
+                        <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa3c7"/></marker>
+                        <linearGradient id="gacc" x1="0" x2="1"><stop offset="0" stop-color="#6c63ff"/><stop offset="1" stop-color="#e04fb0"/></linearGradient>
+                    </defs>
+                    <g class="flow" stroke="#9aa3c7" stroke-width="1.6" fill="none" marker-end="url(#arr)">
+                        <path d="M95 58 L220 96"/><path d="M280 58 L280 96"/><path d="M465 58 L340 96"/>
+                        <path d="M280 134 L280 166"/>
+                        <path d="M240 204 L160 236"/><path d="M320 204 L400 236"/>
+                        <path d="M160 288 L240 318"/><path d="M400 288 L320 318"/>
+                        <path d="M280 356 L280 386"/>
+                    </g>
+                    <g class="node src"><a href="#experience">
+                        <rect x="20" y="22" width="150" height="36" rx="18"/><text x="95" y="45">Reports &amp; filings</text></a>
+                        <a href="#experience"><rect x="205" y="22" width="150" height="36" rx="18"/><text x="280" y="45">APIs &amp; licensed data</text></a>
+                        <a href="#experience"><rect x="390" y="22" width="150" height="36" rx="18"/><text x="465" y="45">Market data</text></a>
+                    </g>
+                    <a href="#projects" class="node"><rect x="140" y="96" width="280" height="38" rx="8"/><text x="280" y="113" class="t1">Data pipelines &amp; data contracts</text><text x="280" y="127" class="t2">420,000+ records keep source, unit and date</text></a>
+                    <a href="#projects" class="node"><rect x="140" y="166" width="280" height="38" rx="8"/><text x="280" y="183" class="t1">Knowledge graph of metric definitions</text><text x="280" y="197" class="t2">100+ metrics defined once, with provenance</text></a>
+                    <a href="#projects" class="node"><rect x="40" y="236" width="240" height="52" rx="8"/><text x="160" y="254" class="t1">LLM extraction</text><text x="160" y="268" class="t2">OntoMetric: under 10% to 65 to 90%</text><text x="160" y="281" class="t2">48x lower cost per validated result</text></a>
+                    <a href="#projects" class="node"><rect x="280" y="236" width="240" height="52" rx="8"/><text x="400" y="254" class="t1">Tool-calling agents</text><text x="400" y="268" class="t2">Reporting Agent: 937,000 rows, 5 tools</text><text x="400" y="281" class="t2">Portfolio Agent: roles and approval</text></a>
+                    <a href="#projects" class="node ctl"><rect x="110" y="318" width="340" height="38" rx="8"/><text x="280" y="335" class="t1">Controls</text><text x="280" y="349" class="t2">roles, second approver, number check, tests in CI</text></a>
+                    <a href="#publications" class="node out"><rect x="140" y="386" width="280" height="40" rx="20"/><text x="280" y="411" class="t1">Traceable answers, every figure to its source</text></a>
+                </svg>
+            </div>
         </div>
     </section>
-
-    <!-- Section tabs: one section is shown at a time -->
-    <nav id="tabbar" aria-label="Sections">
-        <div class="tab-in">
-            <button data-tab="about">About</button>
-            <button data-tab="projects">Projects</button>
-            <button data-tab="publications">Publications</button>
-            <button data-tab="awards">Awards</button>
-            <button data-tab="experience">Experience</button>
-            <button data-tab="skills">Skills</button>
-            <button data-tab="contact">Contact</button>
-        </div>
-    </nav>
 
     <!-- About Section -->
     <section id="about" class="section">

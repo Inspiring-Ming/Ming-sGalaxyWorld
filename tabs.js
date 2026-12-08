@@ -1,27 +1,32 @@
-// One section at a time: the hero stays, the chosen section shows under the tab bar.
+// Views: the hero is the home view; each section opens on its own under the top bar.
 (function () {
-    const ids = ['about', 'projects', 'publications', 'awards', 'experience', 'skills', 'contact'];
-    const buttons = document.querySelectorAll('#tabbar button');
-    const tabbar = document.getElementById('tabbar');
+    const ids = ['hero', 'about', 'awards', 'projects', 'publications', 'experience', 'skills', 'contact'];
+    const navLinks = document.querySelectorAll('.nav-links a');
 
-    function show(id, scroll) {
-        if (!ids.includes(id)) id = 'about';
-        ids.forEach(x => document.getElementById(x).classList.toggle('tab-hidden', x !== id));
-        buttons.forEach(b => b.classList.toggle('on', b.dataset.tab === id));
+    function show(id) {
+        if (!ids.includes(id)) id = 'hero';
+        ids.forEach(x => {
+            const el = document.getElementById(x);
+            el.classList.toggle('view-hidden', x !== id);
+            el.classList.toggle('view-on', x === id && x !== 'hero');
+        });
+        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
         document.querySelectorAll('.fade-in').forEach(el => el.classList.add('visible'));
-        if (history.replaceState) history.replaceState(null, '', '#' + id);
-        if (scroll) window.scrollTo({ top: tabbar.offsetTop - 70, behavior: 'smooth' });
+        if (history.replaceState) history.replaceState(null, '', id === 'hero' ? location.pathname : '#' + id);
+        window.scrollTo({ top: 0 });
+        const menu = document.querySelector('.nav-links');
+        if (menu) menu.classList.remove('active');
     }
 
-    buttons.forEach(b => b.addEventListener('click', () => show(b.dataset.tab, true)));
-
-    // Top nav and hero buttons use the same tabs.
-    document.querySelectorAll('a[href^="#"]').forEach(a => {
+    document.addEventListener('click', e => {
+        const a = e.target.closest('a[href^="#"]');
+        if (!a) return;
         const id = a.getAttribute('href').slice(1);
         if (!ids.includes(id)) return;
-        a.addEventListener('click', e => { e.preventDefault(); e.stopImmediatePropagation(); show(id, true); }, true);
+        e.preventDefault();
+        show(id);
     });
 
-    const start = location.hash.slice(1);
-    show(ids.includes(start) ? start : 'about', ids.includes(start));
+    window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+    show(location.hash.slice(1));
 })();
