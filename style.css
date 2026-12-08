@@ -1405,3 +1405,12 @@ footer p {
 .hero-two .hero-name { font-size: clamp(2.2rem, 4.4vw, 3.4rem); }
 .hero-two .hero-subtitle { font-size: 0.98rem; margin-bottom: 1.3rem; }
 @media (max-width: 900px) { .hero-stats { flex-wrap: wrap; } .hero-stats a { flex: 1 1 40%; } }
+.hero-figure .node text.t1 { font-size: 12px; }
+.hero-figure .node text.t2 { font-size: 9.8px; }
+.figure-cap { margin-top: 0.6rem; text-align: center; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.06em; color: var(--text-muted); }
+.live-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #e04fb0; margin-right: 0.5rem; vertical-align: middle; animation: blink 1.4s ease-in-out infinite; }
+@keyframes blink { 0%, 100% { opacity: 0.35; transform: scale(0.9); } 50% { opacity: 1; transform: scale(1.15); } }
+/* a highlight runs down the diagram, one box at a time */
+.hero-figure .node rect { animation: runglow 7s ease-in-out infinite; animation-delay: calc(1.8s + var(--i, 0) * 0.55s); }
+@keyframes runglow { 0%, 6%, 100% { stroke: #c9cff0; } 3% { stroke: #6c63ff; filter: drop-shadow(0 0 10px rgba(108, 99, 255, 0.45)); } }
+.hero-figure .node.out rect { animation: none; }
