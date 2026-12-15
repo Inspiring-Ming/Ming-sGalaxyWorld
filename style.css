@@ -1458,3 +1458,7 @@ footer p {
     .hero-figure { max-width: min(440px, 100%); }
     .hero-figure svg { max-width: 100%; display: block; }
 }
+@media (max-width: 768px) {
+    .project-stat b, .project-stat strong, .project-stat .stat-num { white-space: nowrap; font-size: 2rem; }
+    .project-stat { gap: 0.6rem; }
+}
