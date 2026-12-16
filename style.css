@@ -1432,12 +1432,10 @@ footer p {
     .hero-two .hero-subtitle { margin: 0 auto 0.5rem; font-size: 0.95rem; max-width: 100%; }
     .hero-figure { width: 100%; max-width: 440px; margin: 0 auto; }
     .hero-figure svg { width: 100%; height: auto; max-height: none; }
-    /* phones: titles only inside the boxes, the concept lines return on tablet and desktop */
-    .hero-figure .node text.t2 { display: none; }
-    .hero-figure .node text.t1 { font-size: 15.5px; transform: translateY(5px); }
-    .hero-figure .node.tall text.t1 { transform: translateY(10px); }
-    .hero-figure .node.out text.t1 { font-size: 13px; transform: none; }
-    .hero-figure .node.src text { font-size: 12.5px; }
+    /* phones: a taller diagram with the same box style, boxes sized to their words */
+    .hero-figure .fig-desktop { display: none; }
+    .hero-figure .fig-mobile { display: block; }
+    .hero-figure .fig-mobile .node.src text { font-size: 11px; }
     .figure-cap { font-size: 0.68rem; }
     .orb { filter: blur(40px); opacity: 0.45; }
     .orb-a { width: 260px; height: 260px; left: -120px; top: 5%; }
@@ -1488,3 +1486,7 @@ footer p {
     .contact-links { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; width: 100%; max-width: 360px; margin: 0 auto; }
     .contact-links .contact-item { width: auto; min-width: 0; margin: 0; }
 }
+
+.hero-figure .fig-mobile { display: none; }
+@media (max-width: 900px) { .hero-figure .fig-desktop { display: none; } .hero-figure .fig-mobile { display: block; max-width: 400px; margin: 0 auto; } }
+.hero-figure .fig-mobile .node.out rect { fill: url(#gacc2); }
