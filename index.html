@@ -156,7 +156,7 @@
     <h3 class="project-name">Portfolio Agent</h3>
     <div class="project-stat"><b>4 of 21</b><span>runs where the grounding check caught an invented figure</span></div>
     <p class="project-desc">An LLM agent that answers portfolio questions and checks trades against mandate limits, with the controls a bank requires before an agent touches its data.</p>
-    <div class="project-kicker">Skills shown</div>
+    <div class="project-kicker">Core concepts</div>
     <div class="project-caps"><span>Agent orchestration</span><span>Tool calling (MCP)</span><span>Role-based access control</span><span>Human-in-the-loop approval</span><span>Grounding checks</span><span>Observability</span></div>
     <ul class="project-highlights">
         <li><b>Built:</b> Three MCP servers behind a FastAPI gateway. The model chooses each step; deterministic services do the work. Signed session tokens, roles and rate limits at the boundary.</li>
@@ -176,7 +176,7 @@
     <h3 class="project-name">Reporting Agent</h3>
     <div class="project-stat"><b>937,000</b><span>metric rows behind one service, five tools</span></div>
     <p class="project-desc">A question-answering service over a metric store, built two ways so a fixed retrieval pipeline and a tool-calling agent could be compared on cost and testability.</p>
-    <div class="project-kicker">Skills shown</div>
+    <div class="project-kicker">Core concepts</div>
     <div class="project-caps"><span>Retrieval-augmented generation</span><span>Tool-calling agents</span><span>Grounded answers</span><span>Prompt caching</span><span>CI testing</span></div>
     <ul class="project-highlights">
         <li><b>Built:</b> Five read-only tools over one data store, an eight-turn cap instead of an open loop, and tool failures returned to the model so it recovers. Flask service in Docker.</li>
@@ -197,7 +197,7 @@
     <h3 class="project-name">Company Metrics Explorer</h3>
     <div class="project-stat"><b>6.6M</b><span>raw observations to 57,771 companies by 95 metrics</span></div>
     <p class="project-desc">An analytics application that turns raw disclosure observations into an analysis-ready dataset, with clustering, industry profiles and a SQL console.</p>
-    <div class="project-kicker">Skills shown</div>
+    <div class="project-kicker">Core concepts</div>
     <div class="project-caps"><span>Data wrangling at scale</span><span>Dimensionality reduction (PCA)</span><span>Clustering (K-Means)</span><span>Exploratory analytics</span><span>Dashboarding</span></div>
     <ul class="project-highlights">
         <li><b>Built:</b> A cleaning and reshaping pipeline into curated SQLite tables; a Streamlit dashboard with Plotly charts and a read-only SQL console; live on Hugging Face Spaces.</li>
@@ -218,7 +218,7 @@
     <h3 class="project-name">Metric Knowledge Graph System</h3>
     <div class="project-stat"><b>420,000+</b><span>records across 40+ companies, every figure with its lineage</span></div>
     <p class="project-desc">An ontology-driven, service-oriented system that defines 100+ metrics once, computes them over company data and produces reports an auditor can follow back to the source row.</p>
-    <div class="project-kicker">Skills shown</div>
+    <div class="project-kicker">Core concepts</div>
     <div class="project-caps"><span>Ontology design (RDF/OWL)</span><span>SPARQL</span><span>Service-oriented architecture</span><span>Data contracts</span><span>Data lineage</span><span>REST APIs</span></div>
     <ul class="project-highlights">
         <li><b>Built:</b> Four services: knowledge graph management, data retrieval, metric calculation and report generation. The RDF graph links reporting frameworks, metrics, calculation models and company data.</li>
@@ -239,7 +239,7 @@
     <h3 class="project-name">OntoMetric extraction</h3>
     <div class="project-stat"><b>48x</b><span>lower cost per validated result than unconstrained extraction</span></div>
     <p class="project-desc">An ontology-guided LLM pipeline that turns long reporting standards into a knowledge graph through segmentation, extraction and validation.</p>
-    <div class="project-kicker">Skills shown</div>
+    <div class="project-kicker">Core concepts</div>
     <div class="project-caps"><span>LLM information extraction</span><span>Ontology-guided prompting</span><span>Structured output</span><span>Schema validation</span><span>Provenance tracking</span><span>Cost evaluation</span></div>
     <ul class="project-highlights">
         <li><b>Built:</b> Extraction over five entity and five relationship types; semantic type checks and rule-based schema validation, with every entity carrying its source page.</li>
@@ -261,7 +261,7 @@
     <h3 class="project-name">NewsImpact</h3>
     <div class="project-stat"><b>151 tests</b><span>and 37 decision records run in CI</span></div>
     <p class="project-desc">An hourly pipeline that scores news for a stock list: is the story real, how reliable are its sources, did the price move beyond the market, and what usually follows.</p>
-    <div class="project-kicker">Skills shown</div>
+    <div class="project-kicker">Core concepts</div>
     <div class="project-caps"><span>Event-driven pipeline design</span><span>Event study (market model)</span><span>Bayesian scoring</span><span>LLM gateway &amp; cost control</span><span>CI/CD</span><span>Architecture decision records</span></div>
     <ul class="project-highlights">
         <li><b>Built:</b> Six modules on one template that talk only through typed events; one gateway for every model call with cache, budget ledger and a monthly cap with a free fallback.</li>
@@ -281,7 +281,7 @@
     <h3 class="project-name">LLM-as-a-Judge Study</h3>
     <div class="project-stat"><b>0.172 vs 0.464</b><span>the same 20 reports scored by two judges</span></div>
     <p class="project-desc">Two LLM judges scored the same bank reports against the SASB standard and disagreed on the size of the gap, so the score was tested before anyone relied on it.</p>
-    <div class="project-kicker">Skills shown</div>
+    <div class="project-kicker">Core concepts</div>
     <div class="project-caps"><span>LLM-as-a-judge</span><span>Evaluation design</span><span>Reproducible retrieval</span><span>Ablation studies</span><span>Human validation</span></div>
     <ul class="project-highlights">
         <li><b>Built:</b> Checksummed reports, fixed chunking (568 evidence chunks) and deterministic keyword retrieval per topic, so every run sees the same evidence.</li>
@@ -302,7 +302,7 @@
     <h3 class="project-name">IMDb Sentiment Analysis</h3>
     <div class="project-stat"><b>0.84</b><span>F1 on 50,000 reviews</span></div>
     <p class="project-desc">Sentiment classification of movie reviews with word embeddings trained from scratch and three neural architectures compared on identical splits.</p>
-    <div class="project-kicker">Skills shown</div>
+    <div class="project-kicker">Core concepts</div>
     <div class="project-caps"><span>Deep learning (Keras)</span><span>Word embeddings</span><span>Model comparison</span><span>Leakage-free evaluation</span><span>Deployment</span></div>
     <ul class="project-highlights">
         <li><b>Built:</b> Word2Vec trained from scratch; Global Average Pooling, Flatten-MLP and LSTM classifiers; a Docker image running live on Hugging Face Spaces.</li>
@@ -323,7 +323,7 @@
     <h3 class="project-name">Topic Classifier &amp; Recommender</h3>
     <div class="project-stat"><b>0.937</b><span>macro-F1; Precision@5 of 0.835</span></div>
     <p class="project-desc">A text classifier and recommender chosen through a cross-validated model bake-off, with error bars on every score.</p>
-    <div class="project-kicker">Skills shown</div>
+    <div class="project-kicker">Core concepts</div>
     <div class="project-caps"><span>Text classification</span><span>Recommender evaluation</span><span>Cross-validation</span></div>
     <ul class="project-highlights">
         <li><b>Built:</b> A scikit-learn bake-off with StratifiedKFold, so each model&rsquo;s score comes with its spread.</li>
@@ -342,7 +342,7 @@
     <h3 class="project-name">ESGMKG: Metrics Knowledge Graph</h3>
     <div class="project-stat"><b>RDF / OWL</b><span>one ontology, three serialisations</span></div>
     <p class="project-desc">The ontology behind the metric system: company disclosure metrics modelled once and published for reuse.</p>
-    <div class="project-kicker">Skills shown</div>
+    <div class="project-kicker">Core concepts</div>
     <div class="project-caps"><span>Ontology engineering</span><span>RDF/OWL modelling</span><span>Triple store (Stardog)</span></div>
     <ul class="project-highlights">
         <li><b>Built:</b> The graph published as Turtle, RDF/XML and JSON, with a Stardog build.</li>
