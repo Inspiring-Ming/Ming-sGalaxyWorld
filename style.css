@@ -1482,3 +1482,12 @@ footer p {
     .contact-links { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; width: 100%; max-width: 360px; margin: 0 auto; }
     .contact-links .contact-item { width: auto; min-width: 0; margin: 0; }
 }
+
+/* ===== Project cards: capability row and section kickers ===== */
+.project-kicker { font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); margin: 0.9rem 0 0.35rem; }
+.project-caps { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.project-caps span { font-size: 0.76rem; font-weight: 600; padding: 0.28rem 0.65rem; border-radius: 999px; background: rgba(108, 99, 255, 0.09); color: var(--accent); border: 1px solid rgba(108, 99, 255, 0.18); }
+.project-highlights { margin-top: 0.9rem; }
+.project-highlights li b { color: var(--text-primary); font-weight: 600; }
+.project-desc { margin-bottom: 0.2rem; }
+.project-stat b { white-space: nowrap; }

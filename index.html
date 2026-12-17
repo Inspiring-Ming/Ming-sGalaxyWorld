@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=23">
+    <link rel="stylesheet" href="style.css?v=24">
 </head>
 <body>
     <!-- Navigation -->
@@ -151,216 +151,218 @@
             </div>
             <div class="projects-grid">
 
-                <article class="project-card featured" data-cat="agents">
-                    <div class="project-label">Featured · Agentic AI · Oct 2026</div>
-                    <h3 class="project-name">Portfolio Agent</h3>
-                    <div class="project-stat"><b>4 of 21</b><span>drafts caught inventing a figure</span></div>
-                    <p class="project-desc">The controls a bank would want before an agent touches its data. An LLM agent that answers portfolio questions and checks trades against mandate limits on top of an existing metric system. <strong>The model chooses each step; deterministic services do the work.</strong> The model never computes a number and never executes an action itself.</p>
-                    <ul class="project-highlights">
-                        <li>Role-based access: a portfolio manager and a compliance officer get different entitlements; signed session tokens and rate limits at the boundary.</li>
-                        <li>A trade that breaches the mandate is held for approval by a second person with the override entitlement (four-eyes rule).</li>
-                        <li>Every number in an answer must appear in a tool result or the request; otherwise the draft is rejected. Bound of 12 model calls per request.</li>
-                        <li>Three MCP servers behind a FastAPI service, five Docker Compose services, full trace of every call.</li>
-                        <li><strong>Tested by:</strong> boundary-invariant probes that try to break each rule and record whether it held; every goal run three times to measure stability.</li>
-                    </ul>
-                    <div class="project-tech">
-                        <span>Python</span><span>Claude (tool use)</span><span>MCP</span><span>FastAPI</span><span>Docker Compose</span><span>pytest</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://inspiring-ming.github.io/portfolio/portfolio-agent.html" target="_blank" rel="noopener">Design notes</a>
-                        <a href="https://github.com/Inspiring-Ming/AI-Agent-for-ESG" target="_blank" rel="noopener">GitHub</a>
-                    </div>
-                </article>
+<article class="project-card featured" data-cat="agents">
+    <div class="project-label">Agentic AI &middot; Oct 2026 &middot; case study in the ICSA 2027 paper</div>
+    <h3 class="project-name">Portfolio Agent</h3>
+    <div class="project-stat"><b>4 of 21</b><span>runs where the grounding check caught an invented figure</span></div>
+    <p class="project-desc">An LLM agent that answers portfolio questions and checks trades against mandate limits, with the controls a bank requires before an agent touches its data.</p>
+    <div class="project-kicker">Capabilities</div>
+    <div class="project-caps"><span>Agent orchestration</span><span>Tool calling (MCP)</span><span>Role-based access control</span><span>Human-in-the-loop approval</span><span>Grounding checks</span><span>Observability</span></div>
+    <ul class="project-highlights">
+        <li><b>Built:</b> Three MCP servers behind a FastAPI gateway. The model chooses each step; deterministic services do the work. Signed session tokens, roles and rate limits at the boundary.</li>
+        <li><b>Result:</b> A trade that breaches the mandate is held for a second approver (four-eyes rule). Every number in an answer must trace to a tool result or the request.</li>
+        <li><b>Verified:</b> Boundary-invariant probes against each rule, 8 of 8 held; every goal run three times for stability; a full trace of every call.</li>
+    </ul>
+    <div class="project-kicker">Stack</div>
+    <div class="project-tech"><span>Python</span><span>Claude (tool use)</span><span>MCP</span><span>FastAPI</span><span>Docker Compose</span><span>pytest</span></div>
+    <div class="project-links">
+        <a href="https://inspiring-ming.github.io/portfolio/portfolio-agent.html" target="_blank" rel="noopener">Design notes</a>
+        <a href="https://github.com/Inspiring-Ming/AI-Agent-for-ESG" target="_blank" rel="noopener">GitHub</a>
+    </div>
+</article>
 
-                <article class="project-card featured" data-cat="agents">
-                    <div class="project-label">Featured · RAG &amp; Agents · AMP AI Expo, May 2026</div>
-                    <h3 class="project-name">Reporting Agent</h3>
-                    <div class="project-stat"><b>937,000</b><span>metric rows, five tools, 21 tests</span></div>
-                    <p class="project-desc">A question-answering service over a metric store of <strong>937,000 records</strong>, with two paths built to be compared: a fixed retrieval pipeline and a tool-calling agent. The simpler path stayed the default because it is cheaper and easier to test.</p>
-                    <ul class="project-highlights">
-                        <li>Five read-only tools over one data store; eight-turn cap instead of an open loop; tool failures returned to the model so it recovers.</li>
-                        <li>Answers labelled as grounded in the store or extended by the model, so a reader can see what is evidenced.</li>
-                        <li>Prompt caching with token reporting; six SASB industries, including insurance and banking.</li>
-                        <li>Flask service in Docker; shown at the AMP AI Expo.</li>
-                        <li><strong>Tested by:</strong> 21 pytest tests in GitHub Actions against scripted model responses, so the control flow is verified with no API key or dataset.</li>
-                    </ul>
-                    <div class="project-tech">
-                        <span>Python</span><span>Anthropic API</span><span>RAG</span><span>Flask</span><span>Docker</span><span>GitHub Actions</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://inspiring-ming.github.io/portfolio/reporting-agent.html" target="_blank" rel="noopener">Design notes</a>
-                        <a href="https://inspiring-ming.github.io/Reporting-Agent-for-ESG/" target="_blank" rel="noopener">Project Page</a>
-                        <a href="https://github.com/Inspiring-Ming/Reporting-Agent-for-ESG" target="_blank" rel="noopener">GitHub</a>
-                    </div>
-                </article>
+<article class="project-card featured" data-cat="agents">
+    <div class="project-label">RAG &amp; Agents &middot; AMP AI Expo, May 2026</div>
+    <h3 class="project-name">Reporting Agent</h3>
+    <div class="project-stat"><b>937,000</b><span>metric rows behind one service, five tools</span></div>
+    <p class="project-desc">A question-answering service over a metric store, built two ways so a fixed retrieval pipeline and a tool-calling agent could be compared on cost and testability.</p>
+    <div class="project-kicker">Capabilities</div>
+    <div class="project-caps"><span>Retrieval-augmented generation</span><span>Tool-calling agents</span><span>Grounded answers</span><span>Prompt caching</span><span>CI testing</span></div>
+    <ul class="project-highlights">
+        <li><b>Built:</b> Five read-only tools over one data store, an eight-turn cap instead of an open loop, and tool failures returned to the model so it recovers. Flask service in Docker.</li>
+        <li><b>Result:</b> Answers labelled as grounded in the store or extended by the model. The simpler pipeline stayed the default because it is cheaper and easier to test.</li>
+        <li><b>Verified:</b> 21 pytest tests in GitHub Actions against scripted model responses, so the control flow is checked without an API key or dataset.</li>
+    </ul>
+    <div class="project-kicker">Stack</div>
+    <div class="project-tech"><span>Python</span><span>Anthropic API</span><span>RAG</span><span>Flask</span><span>Docker</span><span>GitHub Actions</span></div>
+    <div class="project-links">
+        <a href="https://inspiring-ming.github.io/portfolio/reporting-agent.html" target="_blank" rel="noopener">Design notes</a>
+        <a href="https://inspiring-ming.github.io/Reporting-Agent-for-ESG/" target="_blank" rel="noopener">Project page</a>
+        <a href="https://github.com/Inspiring-Ming/Reporting-Agent-for-ESG" target="_blank" rel="noopener">GitHub</a>
+    </div>
+</article>
 
-                <article class="project-card featured" data-cat="data">
-                    <div class="project-label">Featured · Data Science & Analytics</div>
-                    <h3 class="project-name">Company Metrics Explorer</h3>
-                    <div class="project-stat"><b>6.6M</b><span>observations to 57,771 companies by 95 metrics</span></div>
-                    <p class="project-desc">An interactive analytics application that transforms <strong>6.6M raw observations</strong> into an analysis-ready dataset covering <strong>57,771 companies and 95 metrics</strong>. Applies PCA, K-Means clustering, industry profiling, and SQL-based exploration to uncover patterns across companies and industries.</p>
-                    <ul class="project-highlights">
-                                                <li>Found that the leading factor (17.5% of variance) measured how much each company reports, not how it performs, and flagged it as a data artefact before building on it.</li>
-                        <li>Built K-Means company archetypes in PCA space and analysed reported vs. vendor-estimated figures.</li>
-                        <li>Developed an interactive dashboard with visual analytics and a read-only SQL console over curated SQLite tables.</li>
-                        <li>Deployed as a live application on Hugging Face Spaces.</li>
-                    </ul>
-                    <div class="project-tech">
-                        <span>Python</span><span>scikit-learn</span><span>Pandas</span><span>PCA</span><span>K-Means</span><span>SQLite</span><span>Streamlit</span><span>Plotly</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://inspiring-ming.github.io/portfolio/esg-landscape.html" target="_blank" rel="noopener">Design notes</a>
-                        <a href="https://huggingface.co/spaces/Inspiring-Ming/esg-landscape-explorer" target="_blank" rel="noopener">Live App</a>
-                    </div>
-                    <p class="project-note">Demo password: <strong>ming</strong></p>
-                </article>
+<article class="project-card featured" data-cat="data">
+    <div class="project-label">Data Science &amp; Analytics</div>
+    <h3 class="project-name">Company Metrics Explorer</h3>
+    <div class="project-stat"><b>6.6M</b><span>raw observations to 57,771 companies by 95 metrics</span></div>
+    <p class="project-desc">An analytics application that turns raw disclosure observations into an analysis-ready dataset, with clustering, industry profiles and a SQL console.</p>
+    <div class="project-kicker">Capabilities</div>
+    <div class="project-caps"><span>Data wrangling at scale</span><span>Dimensionality reduction (PCA)</span><span>Clustering (K-Means)</span><span>Exploratory analytics</span><span>Dashboarding</span></div>
+    <ul class="project-highlights">
+        <li><b>Built:</b> A cleaning and reshaping pipeline into curated SQLite tables; a Streamlit dashboard with Plotly charts and a read-only SQL console; live on Hugging Face Spaces.</li>
+        <li><b>Result:</b> K-Means company archetypes in PCA space, and a comparison of reported against vendor-estimated figures.</li>
+        <li><b>Verified:</b> The leading factor (17.5% of variance) measured how much a company reports, not how it performs, and was flagged as an artefact before anything was built on it.</li>
+    </ul>
+    <div class="project-kicker">Stack</div>
+    <div class="project-tech"><span>Python</span><span>scikit-learn</span><span>pandas</span><span>SQLite</span><span>Streamlit</span><span>Plotly</span></div>
+    <div class="project-links">
+        <a href="https://inspiring-ming.github.io/portfolio/esg-landscape.html" target="_blank" rel="noopener">Design notes</a>
+        <a href="https://huggingface.co/spaces/Inspiring-Ming/esg-landscape-explorer" target="_blank" rel="noopener">Live app</a>
+    </div>
+    <p class="project-note">Demo password: <strong>ming</strong></p>
+</article>
 
-                <article class="project-card featured" data-cat="data">
-                    <div class="project-label">Featured · Knowledge Graphs & Software Architecture</div>
-                    <h3 class="project-name">Metric Knowledge Graph System</h3>
-                    <div class="project-stat"><b>420K+</b><span>records across 40+ companies, with lineage</span></div>
-                    <p class="project-desc">An ontology-driven system for metric definition, computation and reporting: one shared set of 100+ metric definitions, 420,000+ records under a data contract, a REST API, and reports an auditor can follow back to the source row. An RDF knowledge graph connects reporting frameworks, metrics, calculation models and company data, so every computed figure carries its lineage.</p>
-                    <ul class="project-highlights">
-                        <li>Designed a four-service architecture covering knowledge graph management, data retrieval, metric calculation, and report generation.</li>
-                        <li>Modelled the metric domain using RDF/OWL and implemented seven competency questions (CQ1&ndash;CQ7) with SPARQL.</li>
-                        <li>Integrated <strong>420,000+ records across 40+ companies</strong> for metric computation and analysis.</li>
-                        <li>Generated PDF and Word reports with traceable metric calculations and data lineage.</li>
-                        <li>Implemented use cases for the Semiconductors (TC-SC) and Commercial Banking (FN-CB) industries.</li>
-                        <li><strong>Tested by:</strong> seven competency questions the graph must answer, a data contract on the three external datasets, and a pytest suite.</li>
-                    </ul>
-                    <div class="project-tech">
-                        <span>Python</span><span>Flask</span><span>RDFLib</span><span>RDF/OWL</span><span>SPARQL</span><span>Pandas</span><span>REST APIs</span><span>ReportLab</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://inspiring-ming.github.io/portfolio/esg-metric-system.html" target="_blank" rel="noopener">Design notes</a>
-                        <a href="https://inspiring-ming.github.io/ESG-Metric-System/" target="_blank" rel="noopener">Project Page</a>
-                        <a href="https://github.com/Inspiring-Ming/ESG-Metric-System" target="_blank" rel="noopener">GitHub</a>
-                    </div>
-                </article>
+<article class="project-card featured" data-cat="data">
+    <div class="project-label">Knowledge Graphs &amp; Software Architecture &middot; IEEE ICWS 2026</div>
+    <h3 class="project-name">Metric Knowledge Graph System</h3>
+    <div class="project-stat"><b>420,000+</b><span>records across 40+ companies, every figure with its lineage</span></div>
+    <p class="project-desc">An ontology-driven, service-oriented system that defines 100+ metrics once, computes them over company data and produces reports an auditor can follow back to the source row.</p>
+    <div class="project-kicker">Capabilities</div>
+    <div class="project-caps"><span>Ontology design (RDF/OWL)</span><span>SPARQL</span><span>Service-oriented architecture</span><span>Data contracts</span><span>Data lineage</span><span>REST APIs</span></div>
+    <ul class="project-highlights">
+        <li><b>Built:</b> Four services: knowledge graph management, data retrieval, metric calculation and report generation. The RDF graph links reporting frameworks, metrics, calculation models and company data.</li>
+        <li><b>Result:</b> PDF and Word reports with each figure&rsquo;s lineage; use cases for the semiconductor and commercial banking industries.</li>
+        <li><b>Verified:</b> Seven competency questions the graph must answer in SPARQL, a data contract on each external dataset, and a pytest suite.</li>
+    </ul>
+    <div class="project-kicker">Stack</div>
+    <div class="project-tech"><span>Python</span><span>Flask</span><span>RDFLib</span><span>RDF/OWL</span><span>SPARQL</span><span>pandas</span><span>ReportLab</span></div>
+    <div class="project-links">
+        <a href="https://inspiring-ming.github.io/portfolio/esg-metric-system.html" target="_blank" rel="noopener">Design notes</a>
+        <a href="https://inspiring-ming.github.io/ESG-Metric-System/" target="_blank" rel="noopener">Project page</a>
+        <a href="https://github.com/Inspiring-Ming/ESG-Metric-System" target="_blank" rel="noopener">GitHub</a>
+    </div>
+</article>
 
-                <article class="project-card featured" data-cat="llm">
-                    <div class="project-label">Featured · LLMs & Knowledge Graphs · IEEE ICKG 2026</div>
-                    <h3 class="project-name">OntoMetric extraction</h3>
-                    <div class="project-stat"><b>48x</b><span>lower cost per validated result</span></div>
-                    <p class="project-desc">An ontology-guided LLM framework that turns long reporting standards into structured knowledge graphs through a three-stage <strong>segmentation, extraction, and validation</strong> pipeline.</p>
-                    <ul class="project-highlights">
-                        <li>Designed ontology-guided LLM extraction across five entity types and five relationship types.</li>
-                        <li>Implemented semantic type verification and rule-based schema validation with provenance tracking.</li>
-                        <li>Evaluated across SASB, TCFD, IFRS S2, and AASB S2 documents, achieving <strong>65&ndash;90% semantic accuracy</strong> and <strong>80%+ schema compliance</strong>.</li>
-                        <li>Validated 295 of 364 extracted entities (81% retention), with 63&ndash;90% relationship retention.</li>
-                        <li>Reduced LLM processing cost by <strong>48&times; compared with the baseline approach</strong>.</li>
-                        <li><strong>Tested by:</strong> two-stage validation (does it fit the schema, is it right in context) run on both the guided extraction and an unconstrained baseline, reported per document; every entity carries its source page.</li>
-                    </ul>
-                    <div class="project-tech">
-                        <span>Python</span><span>LLMs</span><span>Claude Sonnet</span><span>RDF/OWL</span><span>SPARQL</span><span>PyPDF2</span><span>Knowledge Graphs</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://inspiring-ming.github.io/portfolio/ontometric.html" target="_blank" rel="noopener">Design notes</a>
-                        <a href="https://inspiring-ming.github.io/OntoMetric/" target="_blank" rel="noopener">Project Page</a>
-                        <a href="https://github.com/Inspiring-Ming/OntoMetric" target="_blank" rel="noopener">GitHub</a>
-                        <a href="https://drive.google.com/file/d/1FwsMIAP5nPab4gmboj_oOvq8pmzK62aE/view?usp=sharing" target="_blank" rel="noopener">Paper</a>
-                    </div>
-                </article>
+<article class="project-card featured" data-cat="llm">
+    <div class="project-label">LLMs &amp; Knowledge Graphs &middot; IEEE ICKG 2026</div>
+    <h3 class="project-name">OntoMetric extraction</h3>
+    <div class="project-stat"><b>48x</b><span>lower cost per validated result than unconstrained extraction</span></div>
+    <p class="project-desc">An ontology-guided LLM pipeline that turns long reporting standards into a knowledge graph through segmentation, extraction and validation.</p>
+    <div class="project-kicker">Capabilities</div>
+    <div class="project-caps"><span>LLM information extraction</span><span>Ontology-guided prompting</span><span>Structured output</span><span>Schema validation</span><span>Provenance tracking</span><span>Cost evaluation</span></div>
+    <ul class="project-highlights">
+        <li><b>Built:</b> Extraction over five entity and five relationship types; semantic type checks and rule-based schema validation, with every entity carrying its source page.</li>
+        <li><b>Result:</b> 65&ndash;90% semantic accuracy and 80%+ schema compliance across SASB, TCFD, IFRS S2 and AASB S2 documents.</li>
+        <li><b>Verified:</b> Two-stage validation (fits the schema, right in context) run on both the guided pipeline and an unconstrained baseline, reported per document.</li>
+    </ul>
+    <div class="project-kicker">Stack</div>
+    <div class="project-tech"><span>Python</span><span>Claude</span><span>RDF/OWL</span><span>SPARQL</span><span>PyPDF2</span></div>
+    <div class="project-links">
+        <a href="https://inspiring-ming.github.io/portfolio/ontometric.html" target="_blank" rel="noopener">Design notes</a>
+        <a href="https://inspiring-ming.github.io/OntoMetric/" target="_blank" rel="noopener">Project page</a>
+        <a href="https://github.com/Inspiring-Ming/OntoMetric" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://arxiv.org/abs/2512.01289" target="_blank" rel="noopener">Paper</a>
+    </div>
+</article>
 
-                <article class="project-card featured" data-cat="ml">
-                    <div class="project-label">Featured · Pipelines &amp; Statistics · Nov 2026</div>
-                    <h3 class="project-name">NewsImpact</h3>
-                    <div class="project-stat"><b>151 tests</b><span>and 37 decision records in CI</span></div>
-                    <p class="project-desc">An hourly pipeline for investors who follow a list of stocks. For every story it asks: is it real, how far can its sources be trusted, did the share price move beyond its market, and what usually follows. <strong>It states facts and what to check, never what to buy or sell.</strong></p>
-                    <ul class="project-highlights">
-                        <li>Event study against the market (SPY, STW): alpha and beta over 120 trading days, abnormal and cumulative abnormal returns, significance at z 1.96.</li>
-                        <li>Source reliability as a Beta-Binomial model per source and topic, so a score comes with an interval that can be explained.</li>
-                        <li>One gateway for every model call: cache, budget check, ledger, a $5 monthly cap with a free fallback. Haiku chosen over Opus on a labelled set (0.96 vs 0.98 at a thirtieth of the cost).</li>
-                        <li>Six modules with one template, talking only through typed events; import rules enforced in CI; every setting stored with its reason.</li>
-                        <li><strong>Tested by:</strong> 151 tests, type checks, import rules, an API contract check, a Docker smoke test and a secret scan on every push. Runs on demo data; the serverless design is a decision record, not a deployment.</li>
-                    </ul>
-                    <div class="project-tech">
-                        <span>Python 3.12</span><span>Pydantic</span><span>SQLite</span><span>GitHub Actions</span><span>Docker</span><span>Anthropic API</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://inspiring-ming.github.io/portfolio/newsimpact.html" target="_blank" rel="noopener">Design notes</a>
-                        <a href="https://github.com/Inspiring-Ming/NewsImpact" target="_blank" rel="noopener">GitHub</a>
-                    </div>
-                </article>
+<article class="project-card featured" data-cat="ml">
+    <div class="project-label">Pipelines &amp; Statistics &middot; Nov 2026</div>
+    <h3 class="project-name">NewsImpact</h3>
+    <div class="project-stat"><b>151 tests</b><span>and 37 decision records run in CI</span></div>
+    <p class="project-desc">An hourly pipeline that scores news for a stock list: is the story real, how reliable are its sources, did the price move beyond the market, and what usually follows.</p>
+    <div class="project-kicker">Capabilities</div>
+    <div class="project-caps"><span>Event-driven pipeline design</span><span>Event study (market model)</span><span>Bayesian scoring</span><span>LLM gateway &amp; cost control</span><span>CI/CD</span><span>Architecture decision records</span></div>
+    <ul class="project-highlights">
+        <li><b>Built:</b> Six modules on one template that talk only through typed events; one gateway for every model call with cache, budget ledger and a monthly cap with a free fallback.</li>
+        <li><b>Result:</b> Abnormal and cumulative abnormal returns against SPY and STW; source reliability as a Beta-Binomial score with an interval; Haiku chosen over Opus on a labelled set at a thirtieth of the cost.</li>
+        <li><b>Verified:</b> Tests, type checks, import rules, an API contract check, a Docker smoke test and a secret scan on every push. Runs on demo data; the serverless design is a decision record, not a deployment.</li>
+    </ul>
+    <div class="project-kicker">Stack</div>
+    <div class="project-tech"><span>Python 3.12</span><span>Pydantic</span><span>SQLite</span><span>GitHub Actions</span><span>Docker</span><span>Anthropic API</span></div>
+    <div class="project-links">
+        <a href="https://inspiring-ming.github.io/portfolio/newsimpact.html" target="_blank" rel="noopener">Design notes</a>
+        <a href="https://github.com/Inspiring-Ming/NewsImpact" target="_blank" rel="noopener">GitHub</a>
+    </div>
+</article>
 
-                <article class="project-card featured" data-cat="llm">
-                    <div class="project-label">Featured · LLM Evaluation · TFSC 2026</div>
-                    <h3 class="project-name">LLM-as-a-Judge Study</h3>
-                    <div class="project-stat"><b>0.172 vs 0.464</b><span>two judges, identical inputs</span></div>
-                    <p class="project-desc">Do the big four Australian banks report what the SASB standard says is material? Two models scored the same 20 reports (ANZ, CBA, NAB, Westpac) and disagreed on the size of the gap. <strong>Agreement between models is not accuracy,</strong> so the score was tested before anyone used it.</p>
-                    <ul class="project-highlights">
-                        <li>Checksummed reports and fixed chunking (568 evidence chunks), so the same evidence comes back on every run.</li>
-                        <li>Deterministic keyword retrieval per SASB topic, chosen over embeddings because a study has to be reproduced exactly.</li>
-                        <li>Two judges on identical inputs; weight and prompt ablations; three repeat runs; 30 pairs checked by hand.</li>
-                        <li><strong>Tested by:</strong> the ablations and repeat runs are scripts in the repository; the result is reported as provisional with no cause claimed. Accepted in Technological Forecasting and Social Change.</li>
-                    </ul>
-                    <div class="project-tech">
-                        <span>Python</span><span>Two hosted LLMs</span><span>PDF chunking</span><span>pandas</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://inspiring-ming.github.io/portfolio/materiality-study.html" target="_blank" rel="noopener">Design notes</a>
-                        <a href="https://inspiring-ming.github.io/Quantifying-Materiality-Misalignment-Risk-/" target="_blank" rel="noopener">Results</a>
-                        <a href="https://github.com/Inspiring-Ming/Quantifying-Materiality-Misalignment-Risk-" target="_blank" rel="noopener">GitHub</a>
-                    </div>
-                </article>
+<article class="project-card featured" data-cat="llm">
+    <div class="project-label">LLM Evaluation &middot; TFSC 2026</div>
+    <h3 class="project-name">LLM-as-a-Judge Study</h3>
+    <div class="project-stat"><b>0.172 vs 0.464</b><span>the same 20 reports scored by two judges</span></div>
+    <p class="project-desc">Two LLM judges scored the same bank reports against the SASB standard and disagreed on the size of the gap, so the score was tested before anyone relied on it.</p>
+    <div class="project-kicker">Capabilities</div>
+    <div class="project-caps"><span>LLM-as-a-judge</span><span>Evaluation design</span><span>Reproducible retrieval</span><span>Ablation studies</span><span>Human validation</span></div>
+    <ul class="project-highlights">
+        <li><b>Built:</b> Checksummed reports, fixed chunking (568 evidence chunks) and deterministic keyword retrieval per topic, so every run sees the same evidence.</li>
+        <li><b>Result:</b> Agreement between models is not accuracy: identical inputs, two judges, two different answers. Reported as provisional with no cause claimed.</li>
+        <li><b>Verified:</b> Weight and prompt ablations, three repeat runs and 30 pairs checked by hand, all as scripts in the repository. Accepted in Technological Forecasting and Social Change.</li>
+    </ul>
+    <div class="project-kicker">Stack</div>
+    <div class="project-tech"><span>Python</span><span>Two hosted LLMs</span><span>PDF chunking</span><span>pandas</span></div>
+    <div class="project-links">
+        <a href="https://inspiring-ming.github.io/portfolio/materiality-study.html" target="_blank" rel="noopener">Design notes</a>
+        <a href="https://inspiring-ming.github.io/Quantifying-Materiality-Misalignment-Risk-/" target="_blank" rel="noopener">Results</a>
+        <a href="https://github.com/Inspiring-Ming/Quantifying-Materiality-Misalignment-Risk-" target="_blank" rel="noopener">GitHub</a>
+    </div>
+</article>
 
-                <article class="project-card" data-cat="ml">
-                    <div class="project-label">Deep Learning & NLP</div>
-                    <h3 class="project-name">IMDb Sentiment Analysis</h3>
-                    <div class="project-stat"><b>0.84</b><span>F1 on 50K reviews, average pooling</span></div>
-                    <p class="project-desc">An end-to-end deep-learning NLP application for classifying sentiment in movie reviews. Uses custom-trained Word2Vec embeddings with a neural network classifier, model comparison, evaluation, and live deployment.</p>
-                    <ul class="project-highlights">
-                        <li>Achieved <strong>83.8% test accuracy and 0.84 F1</strong> on 50K IMDb reviews.</li>
-                        <li>Trained Word2Vec embeddings from scratch and compared Global Average Pooling, Flatten-MLP, and LSTM architectures.</li>
-                        <li>Used leakage-free training, validation, and test splits for model selection and final evaluation.</li>
-                        <li>Containerised the application with Docker and deployed it as an interactive live demo.</li>
-                        <li><strong>Tested by:</strong> three architectures on identical splits, one change at a time; full precision, recall and F1, not one headline number; unit tests on embeddings and preprocessing.</li>
-                    </ul>
-                    <div class="project-tech">
-                        <span>Python</span><span>TensorFlow / Keras</span><span>Word2Vec</span><span>NLP</span><span>Docker</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://inspiring-ming.github.io/portfolio/imdb-sentiment.html" target="_blank" rel="noopener">Design notes</a>
-                        <a href="https://huggingface.co/spaces/Inspiring-Ming/imdb-sentiment-dl" target="_blank" rel="noopener">Live Demo</a>
-                        <a href="https://github.com/Inspiring-Ming/imdb-sentiment-dl" target="_blank" rel="noopener">GitHub</a>
-                    </div>
-                </article>
+<article class="project-card" data-cat="ml">
+    <div class="project-label">Deep Learning &amp; NLP</div>
+    <h3 class="project-name">IMDb Sentiment Analysis</h3>
+    <div class="project-stat"><b>0.84</b><span>F1 on 50,000 reviews</span></div>
+    <p class="project-desc">Sentiment classification of movie reviews with word embeddings trained from scratch and three neural architectures compared on identical splits.</p>
+    <div class="project-kicker">Capabilities</div>
+    <div class="project-caps"><span>Deep learning (Keras)</span><span>Word embeddings</span><span>Model comparison</span><span>Leakage-free evaluation</span><span>Deployment</span></div>
+    <ul class="project-highlights">
+        <li><b>Built:</b> Word2Vec trained from scratch; Global Average Pooling, Flatten-MLP and LSTM classifiers; a Docker image running live on Hugging Face Spaces.</li>
+        <li><b>Result:</b> 83.8% test accuracy and 0.84 F1 with the average-pooling model.</li>
+        <li><b>Verified:</b> One change at a time across architectures; precision, recall and F1 reported in full; unit tests on embeddings and preprocessing.</li>
+    </ul>
+    <div class="project-kicker">Stack</div>
+    <div class="project-tech"><span>Python</span><span>TensorFlow / Keras</span><span>Word2Vec</span><span>Docker</span></div>
+    <div class="project-links">
+        <a href="https://inspiring-ming.github.io/portfolio/imdb-sentiment.html" target="_blank" rel="noopener">Design notes</a>
+        <a href="https://huggingface.co/spaces/Inspiring-Ming/imdb-sentiment-dl" target="_blank" rel="noopener">Live demo</a>
+        <a href="https://github.com/Inspiring-Ming/imdb-sentiment-dl" target="_blank" rel="noopener">GitHub</a>
+    </div>
+</article>
 
-                <article class="project-card" data-cat="ml">
-                    <div class="project-label">NLP &amp; Recommendation</div>
-                    <h3 class="project-name">Topic Classifier &amp; Recommender</h3>
-                    <div class="project-stat"><b>0.937</b><span>macro-F1; Precision@5 0.835</span></div>
-                    <p class="project-desc">A text classifier and recommender built with a cross-validated model bake-off: <strong>SVM at 0.937 macro-F1</strong>, Precision@5 of 0.835, with error bars from StratifiedKFold.</p>
-                    <div class="project-tech">
-                        <span>Python</span><span>scikit-learn</span><span>NLP</span><span>pytest</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://inspiring-ming.github.io/portfolio/topic-recommender.html" target="_blank" rel="noopener">Design notes</a>
-                        <a href="https://github.com/Inspiring-Ming/nlp-topic-recommender" target="_blank" rel="noopener">GitHub</a>
-                    </div>
-                </article>
+<article class="project-card" data-cat="ml">
+    <div class="project-label">NLP &amp; Recommendation</div>
+    <h3 class="project-name">Topic Classifier &amp; Recommender</h3>
+    <div class="project-stat"><b>0.937</b><span>macro-F1; Precision@5 of 0.835</span></div>
+    <p class="project-desc">A text classifier and recommender chosen through a cross-validated model bake-off, with error bars on every score.</p>
+    <div class="project-kicker">Capabilities</div>
+    <div class="project-caps"><span>Text classification</span><span>Recommender evaluation</span><span>Cross-validation</span></div>
+    <ul class="project-highlights">
+        <li><b>Built:</b> A scikit-learn bake-off with StratifiedKFold, so each model&rsquo;s score comes with its spread.</li>
+        <li><b>Result:</b> SVM at 0.937 macro-F1; Precision@5 of 0.835 for the recommender.</li>
+    </ul>
+    <div class="project-kicker">Stack</div>
+    <div class="project-tech"><span>Python</span><span>scikit-learn</span><span>pytest</span></div>
+    <div class="project-links">
+        <a href="https://inspiring-ming.github.io/portfolio/topic-recommender.html" target="_blank" rel="noopener">Design notes</a>
+        <a href="https://github.com/Inspiring-Ming/nlp-topic-recommender" target="_blank" rel="noopener">GitHub</a>
+    </div>
+</article>
 
-                <article class="project-card" data-cat="data">
-                    <div class="project-label">Knowledge Graph &amp; Ontology · Electronics 2024</div>
-                    <h3 class="project-name">ESGMKG: Metrics Knowledge Graph</h3>
-                    <div class="project-stat"><b>RDF / OWL</b><span>one graph, three serialisations</span></div>
-                    <p class="project-desc">The ontology behind the metric system: company disclosure metrics modelled once in RDF/OWL and published as Turtle, RDF/XML and JSON, with a Stardog build. The case study used the IFRS framework in banking. <em>Electronics</em> 13(9), 1719.</p>
-                    <div class="project-tech">
-                        <span>RDF/OWL</span><span>SPARQL</span><span>Stardog</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Inspiring-Ming/ESGMKnowledgeGraph" target="_blank" rel="noopener">GitHub</a>
-                        <a href="https://doi.org/10.3390/electronics13091719" target="_blank" rel="noopener">Paper</a>
-                    </div>
-                </article>
+<article class="project-card" data-cat="data">
+    <div class="project-label">Knowledge Graph &amp; Ontology &middot; <em>Electronics</em> 2024</div>
+    <h3 class="project-name">ESGMKG: Metrics Knowledge Graph</h3>
+    <div class="project-stat"><b>RDF / OWL</b><span>one ontology, three serialisations</span></div>
+    <p class="project-desc">The ontology behind the metric system: company disclosure metrics modelled once and published for reuse.</p>
+    <div class="project-kicker">Capabilities</div>
+    <div class="project-caps"><span>Ontology engineering</span><span>RDF/OWL modelling</span><span>Triple store (Stardog)</span></div>
+    <ul class="project-highlights">
+        <li><b>Built:</b> The graph published as Turtle, RDF/XML and JSON, with a Stardog build.</li>
+        <li><b>Result:</b> Case study with the IFRS framework in banking; the foundation the metric system and OntoMetric build on.</li>
+    </ul>
+    <div class="project-kicker">Stack</div>
+    <div class="project-tech"><span>RDF/OWL</span><span>SPARQL</span><span>Stardog</span></div>
+    <div class="project-links">
+        <a href="https://github.com/Inspiring-Ming/ESGMKnowledgeGraph" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://doi.org/10.3390/electronics13091719" target="_blank" rel="noopener">Paper</a>
+    </div>
+</article>
 
-                <article class="project-card project-add" data-cat="all">
-                    <h3 class="project-name">+ More on GitHub</h3>
-                    <p class="project-desc">Source, tests and READMEs for all of the above, plus smaller exercises: a public-data API client, an ASX announcements notebook and course material for SENG2021.</p>
-                    <div class="project-links">
-                        <a href="https://github.com/Inspiring-Ming" target="_blank" rel="noopener">GitHub Profile</a>
-                    </div>
-                </article>
+<article class="project-card project-add" data-cat="all">
+    <h3 class="project-name">+ More on GitHub</h3>
+    <p class="project-desc">Source, tests and READMEs for all of the above, plus smaller exercises: a public-data API client, an ASX announcements notebook and course material for SENG2021.</p>
+    <div class="project-links">
+        <a href="https://github.com/Inspiring-Ming" target="_blank" rel="noopener">GitHub profile</a>
+    </div>
+</article>
 
             </div>
         </div>
