@@ -1491,3 +1491,10 @@ footer p {
 .project-highlights li b { color: var(--text-primary); font-weight: 600; }
 .project-desc { margin-bottom: 0.2rem; }
 .project-stat b { white-space: nowrap; }
+
+/* scholarships card list */
+.honour-list { list-style: none; padding: 0; margin: 0.2rem 0 0; }
+.honour-list li { padding: 0.5rem 0; border-top: 1px solid var(--border); font-size: 0.9rem; line-height: 1.45; }
+.honour-list li:first-child { border-top: 0; padding-top: 0.2rem; }
+.honour-list li b { display: block; font-weight: 600; color: var(--text-primary); }
+.honour-list li span { display: block; font-size: 0.84rem; color: var(--text-secondary); }
